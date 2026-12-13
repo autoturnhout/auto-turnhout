@@ -1,8 +1,65 @@
 {
- "updated": "2026-12-12T11:47:25.737Z",
+ "updated": "2026-12-13T04:12:17.782Z",
  "source": "2dehands",
- "count": 50,
+ "count": 51,
  "cars": [
+  {
+   "id": "tesla-model-2019-m2476296379",
+   "brand": "Tesla",
+   "model": "Model 3",
+   "version": "3 Dual Motor AWD Long Range",
+   "year": 2019,
+   "km": 309000,
+   "price": 12450,
+   "hp": 211,
+   "fuel": "Elektrisch",
+   "gearbox": "Automaat",
+   "body": "Hatchback",
+   "doors": null,
+   "color": "Zwart",
+   "euro": null,
+   "lez": true,
+   "carpass": true,
+   "warranty": 12,
+   "status": "available",
+   "added": "2026-12-12",
+   "inspectionPoints": 80,
+   "firstOwner": false,
+   "dealerMaintained": false,
+   "work": [],
+   "features": [
+    "Airco",
+    "Navigatie",
+    "Lanewarning",
+    "Dodehoekdetectie",
+    "Botswaarschuwing",
+    "Cruise control",
+    "Start-stopsysteem",
+    "Parkeersensors/Camera"
+   ],
+   "img": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/dc1e7c92-0df8-490b-a18d-b3a1a998b494?rule=ecg_mp_eps$_86",
+   "images": [
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/dc1e7c92-0df8-490b-a18d-b3a1a998b494?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/52c92754-d935-425e-aa2c-a9e980749d76?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/e6bbb777-dbfd-45ec-81f0-2e92f952bfdf?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/b9a2aa6b-779e-4102-8870-8685c9ef6721?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/1d3abba3-3452-49fd-9aeb-a76e3cba1f0d?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/d3006966-06a4-46a4-a4b3-0999de6f4b88?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/55cc7954-e114-49ad-9a6d-543bf48e32b6?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/b968af13-42d7-47c7-95a2-dd9420c6a094?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/d75d927e-d9fd-4996-96e2-8eb80547fb13?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/d716ee0f-e5b9-4a2c-b337-4248289ab77d?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/5db521ac-0120-4e4c-a855-774f20273391?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/7c9b3f6a-8024-4e92-ac57-d9aaf879eac5?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/f21d2ff9-75db-484d-89ac-dbcf51b29bdc?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/d62e4191-3975-4c4d-b189-5c5cb3c0c141?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/77ce64dd-9355-4545-b643-eabe3e3e8490?rule=ecg_mp_eps$_86",
+    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/0f95bdfa-01d4-4090-8644-4dbdae8f3d54?rule=ecg_mp_eps$_86"
+   ],
+   "url": "https://www.2dehands.be/v/auto-s/tesla/m2476296379-tesla-model-3-dual-motor-awd-long-range-2019",
+   "carPassUrl": "https://public.car-pass.be/vhr/b6410fc0-3dd2-4b68-a294-faa1b157a75a",
+   "description": "Tesla Model 3 Dual Motor Long Range 211 pk van bouwjaar 2019 met 309.000 km.\n\nAuto word gekeurd voor verkoop 2 jaar keuring ( inschrijf klaar en gecontroleerd op 80 punten) car-pass."
+  },
   {
    "id": "porsche-cayenne-2015-m2465665096",
    "brand": "Porsche",
@@ -171,7 +228,7 @@
    ],
    "url": "https://www.2dehands.be/v/auto-s/opel/m2471041125-opel-astra-sports-tourer-1-4i-airco-gekeurd-garantie",
    "carPassUrl": "https://public.car-pass.be/vhr/faa535c1-e932-48b6-88b7-ca2a1af39642",
-   "description": "Opel Astra Sport Tourer 1.4i 100 pk van bouwjaar 2014 met 146.000 km.\n\nAuto word gekeurd voor verkoop ( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en van buiten. Netjes dealer onderhouden."
+   "description": "Opel Astra Sport Tourer 1.4i 100 pk van bouwjaar 2014 met 146.000 km.\n\nAuto word gekeurd voor verkoop, keuring geldig voor 2 jaar\n( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en van buiten. Netjes dealer onderhouden."
   },
   {
    "id": "land-rover-range-rover-evoque-2015-m2462605182",
@@ -400,7 +457,7 @@
    ],
    "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2471007961-volkswagen-polo-1-0-blue-motion-airco-garantie",
    "carPassUrl": "https://public.car-pass.be/vhr/29c96832-ab92-43c8-b120-d921f62ac834",
-   "description": "Volkswagen Polo 1.0 59 pk Blue Motion van bouwjaar 2015 met 110.000 km. De ideale starters auto, goedkoop in taks en verzekering.\n\nToegelaten in alle emissie zones\n\nAuto word gekeurd voor verkoop ( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en van buiten. Netjes dealer onderhouden."
+   "description": "Volkswagen Polo 1.0 59 pk Blue Motion van bouwjaar 2015 met 110.000 km. De ideale starters auto, goedkoop in taks en verzekering.\n\nToegelaten in alle emissie zones\n\nAuto word gekeurd voor verkoop, keuring geldig voor 2 jaar\n( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en van buiten. Netjes dealer onderhouden."
   },
   {
    "id": "citroen-c4-cactus-2018-m2474959489",
@@ -506,7 +563,7 @@
    ],
    "url": "https://www.2dehands.be/v/auto-s/volkswagen/m2471021745-volkswagen-golf-1-4i-72-000-km-airco-garantie",
    "carPassUrl": "https://public.car-pass.be/vhr/d54cec6c-c6c9-4b5d-8377-2c5e40dc9f44",
-   "description": "Volkswagen Golf 1.4i 80 pk van bouwjaar 2012 met 72.000 km. De ideale starters auto, goedkoop in taks en verzekering.\n\nToegelaten in alle emissie zones\n\nAuto word gekeurd voor verkoop ( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en van buiten. Netjes dealer onderhouden."
+   "description": "Volkswagen Golf 1.4i 80 pk van bouwjaar 2012 met 72.000 km. De ideale starters auto, goedkoop in taks en verzekering.\n\nToegelaten in alle emissie zones\n\nAuto word gekeurd voor verkoop, keuring geldig voor 2 jaar\n( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en van buiten. Netjes dealer onderhouden."
   },
   {
    "id": "opel-mokka-2014-m2466869364",
@@ -623,7 +680,7 @@
    ],
    "url": "https://www.2dehands.be/v/auto-s/renault/m2471038069-renault-megane-scenic-1-6i-automaat-airco-gekeurd",
    "carPassUrl": "https://public.car-pass.be/vhr/f3a875dc-8ef1-4fd7-b4f4-8c4478964f74",
-   "description": "Renault Megane Scenic 1.6i 108 pk Automaat van bouwjaar 2000 met 201.000 km.\n\nAuto word gekeurd voor verkoop ( inschrijf klaar en gecontroleerd op 80 punten) car-pass."
+   "description": "Renault Megane Scenic 1.6i 108 pk Automaat van bouwjaar 2000 met 201.000 km.\n\nAuto word gekeurd voor verkoop, keuring geldig voor 2 jaar\n( inschrijf klaar en gecontroleerd op 80 punten) en car-pass."
   },
   {
    "id": "renault-scenic-2006-m2472999384",
@@ -1983,7 +2040,7 @@
    ],
    "url": "https://www.2dehands.be/v/auto-s/mini/m2471049953-mini-countryman-one-d-1-5d-airco-navi-garantie",
    "carPassUrl": "https://public.car-pass.be/vhr/bf25d183-2eba-400c-a8a1-845f5b5507f2",
-   "description": "Mini Countryman One D 1.5D 115 pk Euro 6 van bouwjaar 2020 met 185.000 km.\n\nAuto word gekeurd voor verkoop ( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en buiten schaafschade aan bumper. Netjes dealer onderhouden alle facturen aanwezig."
+   "description": "Mini Countryman One D 1.5D 115 pk Euro 6 van bouwjaar 2020 met 185.000 km.\n\nAuto word gekeurd voor verkoop, keuring geldig voor 2 jaar\n( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en buiten schaafschade aan bumper. Netjes dealer onderhouden alle facturen aanwezig."
   },
   {
    "id": "renault-kangoo-2007-m2471033493",
@@ -2031,7 +2088,7 @@
    ],
    "url": "https://www.2dehands.be/v/auto-s/renault/m2471033493-renault-kangoo-1-2i-2007-5-pers-gekeurd-garantie",
    "carPassUrl": "https://public.car-pass.be/vhr/3fd50e69-0e41-4b54-8e2b-b9b5375605fb",
-   "description": "Renault Kangoo 1.2i 74 pk 5 Persoons van bouwjaar 2007 met 224.000 km.\n\nAuto word gekeurd voor verkoop ( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper voor zijn leeftijd van binnen en van buiten. Netjes onderhouden."
+   "description": "Renault Kangoo 1.2i 74 pk 5 Persoons van bouwjaar 2007 met 224.000 km.\n\nAuto word gekeurd voor verkoop, keuring geldig voor 2 jaar\n( inschrijf klaar en gecontroleerd op 80 punten) en car-pass en garantie.\n\nProper voor zijn leeftijd van binnen en van buiten. Netjes onderhouden."
   },
   {
    "id": "opel-grandland-x-2021-m2471027628",
@@ -2100,7 +2157,7 @@
    ],
    "url": "https://www.2dehands.be/v/auto-s/opel/m2471027628-opel-grandland-x-1-6i-180-pk-ultimate-automaat-garantie",
    "carPassUrl": "https://public.car-pass.be/vhr/e3cb80b4-6ae9-4d09-ac1b-7e65e4dcd4d6",
-   "description": "Opel Grandland X 1.6i 180 pk Ultimate Automaat van bouwjaar 2021 met 111.000 km van de eerste eigenaar.\n\nAuto word gekeurd voor verkoop ( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en buiten."
+   "description": "Opel Grandland X 1.6i 180 pk Ultimate Automaat van bouwjaar 2021 met 111.000 km van de eerste eigenaar.\n\nAuto word gekeurd voor verkoop, keuring geldig voor 2 jaar\n( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en buiten."
   },
   {
    "id": "opel-astra-2023-m2459426599",
