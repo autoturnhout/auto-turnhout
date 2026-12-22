@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T03:12:14.156Z",
+ "updated": "2026-12-22T10:40:35.366Z",
  "source": "2dehands",
- "count": 51,
+ "count": 50,
  "cars": [
   {
    "id": "opel-zafira-2009-m2469203752",
@@ -1193,66 +1193,6 @@
    "url": "https://www.2dehands.be/v/auto-s/citroen/m2446294250-citroen-c4-cactus-1-2i-airbump-navi-airco-garantie",
    "carPassUrl": "https://public.car-pass.be/vhr/faa9945f-f645-4ea7-9631-e981e55c237b",
    "description": "Citroen C4 Cactus 1.2i 81 pk Airbump van bouwjaar 2015 met 209.000 km. Gereviseerde motor en distributie vervangen in onze garage.\n\nToegelaten in alle emissie zones\n\nAuto word gekeurd voor verkoop ( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en van buiten. Netjes onderhouden."
-  },
-  {
-   "id": "peugeot-2008-2017-m2446293202",
-   "brand": "Peugeot",
-   "model": "2008",
-   "version": "1.2i Blue Lion",
-   "year": 2017,
-   "km": 96000,
-   "price": 7450,
-   "hp": 110,
-   "fuel": "Benzine",
-   "gearbox": "Automaat",
-   "body": "SUV",
-   "doors": null,
-   "color": "Rood",
-   "euro": null,
-   "lez": true,
-   "carpass": true,
-   "warranty": 12,
-   "status": "reserved",
-   "added": "2026-12-17",
-   "inspectionPoints": 80,
-   "firstOwner": true,
-   "dealerMaintained": true,
-   "work": [
-    "Distributie vervangen"
-   ],
-   "features": [
-    "Navigatie",
-    "Airco",
-    "Trekhaak",
-    "Apple CarPlay",
-    "Cruise control",
-    "Parkeersensoren"
-   ],
-   "img": "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/e5aabcb9-3617-4f7f-ba21-ce3721a5efcb?rule=ecg_mp_eps$_86",
-   "images": [
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/e5aabcb9-3617-4f7f-ba21-ce3721a5efcb?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/a839e0b4-d565-47fd-9fd3-251937506d0b?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/ae788e49-5746-4214-9028-eb739da7a415?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2151b389-ff74-4771-91eb-3eafacd68b31?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/c7801163-56c9-4837-9311-57b815dfd5e9?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/ad4a3333-9822-4e5e-bae6-89d868d31555?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/1109e133-f9ef-4d35-b446-325b89795141?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/1d118fa4-d165-4ba3-9b23-ab5ff6281685?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/081fcd4d-ce47-4562-972f-31f222fcdd02?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/1303b3b1-7a76-4f87-ae8c-b016895510b6?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/2f4709ab-4e13-4b5a-859e-f985ba22e297?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/329e392e-1d20-439a-bae2-5f5975966acd?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/208612cf-16df-415e-9e72-40e70f7ed332?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/38f940a1-c69d-43cc-9b73-9cd4eb19c7eb?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/1695587b-efd6-47ca-9ef5-afc6d2110a40?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/925d53e7-b221-460f-8151-75b58a7a1e46?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/51194e46-84ec-4aac-ad06-d4344584e890?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/830520c2-0f61-482b-ae3c-5b2357a024b8?rule=ecg_mp_eps$_86",
-    "https://images.2dehands.com/api/v1/hz-twh-pro-listing/images/ab625728-3a5d-4169-9f37-ac2782820d84?rule=ecg_mp_eps$_86"
-   ],
-   "url": "https://www.2dehands.be/v/auto-s/peugeot/m2446293202-peugeot-2008-1-2i-blue-lion-automaat-airco-navi-garantie",
-   "carPassUrl": "https://public.car-pass.be/vhr/d5bebabd-6b3f-4a0e-baa2-264139d9e711",
-   "description": "Peugeot 2008 1.2i 110 pk Blue Lion Automaat van bouwjaar 2017 met 96.000 km van de eerste eigenaar.\n\nDistributie recent vervangen.\n\nToegelaten in alle emissie zones\n\nAuto word gekeurd voor verkoop ( inschrijf klaar en gecontroleerd op 80 punten) car-pass en garantie.\n\nProper van binnen en van buiten. Netjes dealer onderhouden."
   },
   {
    "id": "volkswagen-golf-gti-2021-m2456569462",
