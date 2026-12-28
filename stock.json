@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:19:22.036Z",
+ "updated": "2026-12-28T10:13:49.294Z",
  "source": "2dehands",
  "count": 53,
  "cars": [
@@ -1373,7 +1373,7 @@
    "lez": true,
    "carpass": true,
    "warranty": 12,
-   "status": "available",
+   "status": "reserved",
    "added": "2026-12-19",
    "inspectionPoints": 80,
    "firstOwner": true,
